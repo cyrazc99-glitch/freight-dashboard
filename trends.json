@@ -8,7 +8,7 @@
    "desc": "上海出口集装箱运价指数 · 上海→欧洲基本港 40' 现货",
    "source": "上海航运交易所 SCFI，经工商时报 / 经济日报 / ETtoday / 自由财经每周转引",
    "url": "https://www.ctee.com.tw/search/SCFI",
-   "caveat": "07-10、09-04 两点由下一期公布的“周跌额”反推，其余为直接公布值；09-24、09-30 为节假日调整发布日。",
+   "caveat": "07-10、09-04 两点由下一期公布的“周跌额”反推，其余为直接公布值；09-24、09-30 为节假日调整发布日。 12-11 期 40' 分航线值截至 12-11 傍晚未找到公开转引（官网需登录），暂缺，不插补；下期补入。",
    "points": [
     {
      "date": "2026-06-12",
@@ -132,6 +132,27 @@
      "value": 3402,
      "derived": false,
      "url": "https://yihang-shipping.com/insights/container-freight-rate-index/"
+    },
+    {
+     "date": "2026-11-20",
+     "value": 3356,
+     "derived": false,
+     "url": "https://news.cnyes.com/news/id/6669047",
+     "note": "周跌46、−1.35%；工商时报同日亦报 3,356"
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3745,
+     "derived": false,
+     "url": "https://www.ctee.com.tw/news/20261130700533-430503",
+     "note": "周涨389、+11.59%；时报资讯 / 工商时报转引"
+    },
+    {
+     "date": "2026-12-04",
+     "value": 4063,
+     "derived": false,
+     "url": "https://www.ctee.com.tw/news/20261205700103-439901",
+     "note": "周涨318、+8.49%；工商时报 / 航运界（新浪转载上海航交所周报）转引"
     }
    ],
    "seriesUrlNote": "系列级出处为搜索页，非具体文章；逐点文章链接待补"
@@ -143,7 +164,7 @@
    "desc": "上海→地中海基本港 40' 现货（对应马赛/意大利海运行）",
    "source": "上海航运交易所 SCFI，经工商时报等每周转引",
    "url": "https://www.ctee.com.tw/search/SCFI",
-   "caveat": "07-10、09-04 两点由下一期公布的“周跌额”反推。",
+   "caveat": "07-10、09-04 两点由下一期公布的“周跌额”反推。 12-11 期 40' 分航线值截至 12-11 傍晚未找到公开转引（官网需登录），暂缺，不插补；下期补入。",
    "points": [
     {
      "date": "2026-06-12",
@@ -267,6 +288,27 @@
      "value": 4746,
      "derived": false,
      "url": "https://yihang-shipping.com/insights/container-freight-rate-index/"
+    },
+    {
+     "date": "2026-11-20",
+     "value": 4871,
+     "derived": false,
+     "url": "https://news.cnyes.com/news/id/6669047",
+     "note": "周涨125、+2.63%。工商时报 11-21 误写 4,371，未采用"
+    },
+    {
+     "date": "2026-11-27",
+     "value": 5764,
+     "derived": false,
+     "url": "https://www.ctee.com.tw/news/20261130700533-430503",
+     "note": "周涨893、+18.33%；时报资讯 / 工商时报转引"
+    },
+    {
+     "date": "2026-12-04",
+     "value": 6064,
+     "derived": false,
+     "url": "https://www.ctee.com.tw/news/20261205700103-439901",
+     "note": "周涨300、+5.20%；工商时报转引。领航保 12-07 文写 6,040，与周涨 300 不符，未采用"
     }
    ],
    "seriesUrlNote": "系列级出处为搜索页，非具体文章；逐点文章链接待补"
@@ -386,6 +428,34 @@
      "value": 4.87,
      "derived": false,
      "url": "https://www.ajot.com/news/freightos-weekly-update-la-lb-strike-deadline-extended-dem-win-increasing-trade-uncertainty"
+    },
+    {
+     "date": "2026-11-17",
+     "value": 5.05,
+     "derived": false,
+     "url": "https://www.ajot.com/news/freightos-weekly-update-us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks",
+     "note": "周涨4%"
+    },
+    {
+     "date": "2026-11-25",
+     "value": 4.74,
+     "derived": false,
+     "url": "https://airfreight.news/articles/full/freightos-weekly-update-transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away",
+     "note": "周跌6%；Freightos 官网正文亦报 4.74"
+    },
+    {
+     "date": "2026-12-01",
+     "value": 5.4,
+     "derived": false,
+     "url": "https://www.freightos.com/freight-resources/new-tariffs-could-spur-more-frontloading-december-1-2026-update/",
+     "note": "周涨14%"
+    },
+    {
+     "date": "2026-12-08",
+     "value": 4.59,
+     "derived": false,
+     "url": "https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/",
+     "note": "周跌15%"
     }
    ],
    "seriesUrlNote": "该链接为系列级出处"
@@ -483,6 +553,34 @@
      "value": 3422,
      "derived": false,
      "url": "https://www.ajot.com/news/freightos-weekly-update-la-lb-strike-deadline-extended-dem-win-increasing-trade-uncertainty"
+    },
+    {
+     "date": "2026-11-17",
+     "value": 3407,
+     "derived": false,
+     "url": "https://www.ajot.com/news/freightos-weekly-update-us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks",
+     "note": "持平"
+    },
+    {
+     "date": "2026-11-25",
+     "value": 3374,
+     "derived": false,
+     "url": "https://airfreight.news/articles/full/freightos-weekly-update-transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away",
+     "note": "周跌1%"
+    },
+    {
+     "date": "2026-12-01",
+     "value": 3522,
+     "derived": false,
+     "url": "https://container-news.com/freightos-weekly-update-new-tariffs-could-spur-more-frontloading/",
+     "note": "正文「increased 8% last week to $3,522/FEU」；要点栏写周涨4%，与 11-25 的 3,374 相比约 +4.4%，正文 8% 疑为笔误"
+    },
+    {
+     "date": "2026-12-08",
+     "value": 4071,
+     "derived": false,
+     "url": "https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/",
+     "note": "周涨16%"
     }
    ],
    "seriesUrlNote": "该链接为系列级出处"
@@ -494,7 +592,7 @@
    "desc": "Freightos Baltic Index 周值（FBX13 Weekly）",
    "source": "Freightos Weekly Update（AJOT / Air Freight News / freightos.com 转载）",
    "url": "https://www.ajot.com/news/freightos-weekly-update-attacks-disrupt-saudi-air-cargo-china-europe-air-rates-slump",
-   "caveat": "仅收录公布了精确数值的周，不插补。",
+   "caveat": "仅收录公布了精确数值的周，不插补。 12-01 期只公布周涨 8%，无精确值，缺失不插补。",
    "points": [
     {
      "date": "2026-06-23",
@@ -580,6 +678,27 @@
      "value": 4324,
      "derived": false,
      "url": "https://www.ajot.com/news/freightos-weekly-update-la-lb-strike-deadline-extended-dem-win-increasing-trade-uncertainty"
+    },
+    {
+     "date": "2026-11-17",
+     "value": 4295,
+     "derived": false,
+     "url": "https://www.ajot.com/news/freightos-weekly-update-us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks",
+     "note": "周跌1%"
+    },
+    {
+     "date": "2026-11-25",
+     "value": 5162,
+     "derived": false,
+     "url": "https://airfreight.news/articles/full/freightos-weekly-update-transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away",
+     "note": "周涨20%"
+    },
+    {
+     "date": "2026-12-08",
+     "value": 6663,
+     "derived": false,
+     "url": "https://container-news.com/freightos-weekly-update-asia-europe-rates-surge-as-transpacific-prices-continue-to-ease/",
+     "note": "周涨20%（Container News 转载 Freightos 周报的表格）；Freightos 官网正文只给「上周均值 6,824」，口径不同，未采用"
     }
    ],
    "seriesUrlNote": "该链接为系列级出处"
@@ -599,9 +718,63 @@
      "note": "页面当期值（访问于 10-15）",
      "derived": false,
      "url": "https://www.freightos.com/enterprise/terminal/fax-greater-china-asia-to-middle-east/"
+    },
+    {
+     "date": "2026-11-30",
+     "value": 3.68,
+     "derived": false,
+     "url": "https://www.freightos.com/enterprise/terminal/fax-greater-china-asia-to-middle-east/",
+     "note": "页面当期值（访问于 11-30），无标注更新日期，与 10-15 所见相同，是否已刷新待核实"
+    },
+    {
+     "date": "2026-12-11",
+     "value": 3.68,
+     "derived": false,
+     "url": "https://www.freightos.com/enterprise/terminal/fax-greater-china-asia-to-middle-east/",
+     "note": "页面当期值（访问于 12-11），无标注更新日期，与 10-15、11-30 所见相同，是否已刷新待核实"
     }
    ],
    "seriesUrlNote": "该链接为系列级出处"
+  },
+  {
+   "name": "SCFI 南美航线（桑托斯）",
+   "unit": "USD/40'",
+   "color": "#0f766e",
+   "desc": "上海→桑托斯 40' 现货（对应圣保罗/巴西利亚海运危柜底价）。10-16 起上海航交所发布该 40' 分项，此前仅有 20' TEU，早期点不全、不插补。",
+   "source": "上海航运交易所 SCFI，经 ETtoday / 时报资讯 / 工商时报转引",
+   "url": "https://www.ctee.com.tw/news/20261130700533-430503",
+   "caveat": "官网分航线需登录，数值取媒体转引。11-20 一点由 11-27 公布的周涨 398 反推，标为空心点。 12-11 期 40' 分航线值截至 12-11 傍晚未找到公开转引（官网需登录），暂缺，不插补；下期补入。",
+   "points": [
+    {
+     "date": "2026-11-13",
+     "value": 3506,
+     "derived": false,
+     "url": "https://finance.ettoday.net/news/3272139",
+     "note": "ETtoday 称「每大箱」3,506（与同文欧洲/地中海 40' 口径一致）"
+    },
+    {
+     "date": "2026-11-20",
+     "value": 3336,
+     "derived": true,
+     "url": "https://www.chinatimes.com/realtimenews/20261130000929-260410",
+     "note": "由 11-27 期公布的周涨 398 反推（3,734−398）"
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3734,
+     "derived": false,
+     "url": "https://www.chinatimes.com/realtimenews/20261130000929-260410",
+     "note": "周涨398；时报资讯 / 工商时报转引"
+    },
+    {
+     "date": "2026-12-04",
+     "value": 4236,
+     "derived": false,
+     "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazwav4784797.shtml",
+     "note": "40' 周涨13.4%；上海航交所周报（新浪财经转载）"
+    }
+   ],
+   "seriesUrlNote": "系列级出处为转引文章，非上海航交所分航线原页"
   }
  ]
 }
