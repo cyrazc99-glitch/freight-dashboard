@@ -1,7 +1,7 @@
-# Generator: reads 运价看板_v1.5.xlsx + trends.json -> index.html (self-contained, public data only)
+# Generator: reads 运价看板_v1.7.xlsx + trends.json -> index.html (self-contained, public data only)
 import openpyxl, json, re, os, datetime
 D=os.path.dirname(os.path.abspath(__file__))
-XLSX='/workspace/运价看板_v1.6.xlsx'
+XLSX='/workspace/运价看板_v1.7.xlsx'
 wb=openpyxl.load_workbook(XLSX,data_only=True)
 ws=wb['运价看板']
 rows=list(ws.iter_rows(values_only=True))
@@ -42,7 +42,7 @@ if not snapshots: snapshots=[{'cycle':'2026-W49','date':'2026-10-30','prices':pr
 trends=json.load(open(os.path.join(D,'trends.json'),encoding='utf-8'))
 now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
 data={
- 'meta':{'title':'出口运价参考看板','version':'v1.6','cycle':'2026-W50','cycleRange':'约 2026-11-30～12-11（SCFI 12-04，12-11 期 40 尺待核实；Freightos 周报 12-01/12-08；Seabay 12-11；Global Resources 12-01）','cadence':'每两周更新',
+ 'meta':{'title':'出口运价参考看板','version':'v1.7','cycle':'2026-W53','cycleRange':'约 2026-12-14～12-28（SCFI 12-11/12-18/12-25；Freightos 周报 12-15/12-23；Seabay 12-28；Global Resources 12-16）','cadence':'每两周更新',
   'generated':now.strftime('%Y-%m-%d'),'generatedAt':now.strftime('%Y-%m-%d %H:%M')+' (UTC+8)','staleDays':28},
  'routes':routes,
  # Append a new object here each cycle (same route ids) -> sparklines extend automatically
